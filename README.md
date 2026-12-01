@@ -1,5 +1,3 @@
-# meowops-cat-classifier
-
 # MeowOps: End-to-End MLOps Pipeline untuk Klasifikasi Konteks Suara Kucing
 
 ![CI Status](https://github.com/<USERNAME>/<REPO_NAME>/actions/workflows/ci.yml/badge.svg)
