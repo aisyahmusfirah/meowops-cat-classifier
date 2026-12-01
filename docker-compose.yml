@@ -1,0 +1,28 @@
+﻿services:
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.17.0
+    container_name: meowops-mlflow
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./mlruns:/mlruns
+    command: >
+      mlflow server
+      --backend-store-uri sqlite:///mlruns/mlflow.db
+      --default-artifact-root /mlruns
+      --host 0.0.0.0
+      --port 5000
+
+  api:
+    build: .
+    container_name: meowops-api
+    ports:
+      - "8000:8000"
+    environment:
+      - MLFLOW_TRACKING_URI=http://mlflow:5000
+      - MODEL_NAME=cat_meow_classifier
+      - MODEL_ALIAS=champion
+    volumes:
+      - ./reports:/app/reports
+    depends_on:
+      - mlflow
