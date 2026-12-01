@@ -1,7 +1,5 @@
 # MeowOps: End-to-End MLOps Pipeline untuk Klasifikasi Konteks Suara Kucing
 
-![CI Status](https://github.com/<USERNAME>/<REPO_NAME>/actions/workflows/ci.yml/badge.svg)
-
 Proyek ini mengimplementasikan siklus hidup *Machine Learning* (*MLOps*) secara *end-to-end*—mulai dari versioning data, *experiment tracking*, *model registry*, *containerized serving*, CI/CD, hingga *drift monitoring* dan *automated retraining*—untuk mengklasifikasikan maksud di balik suara mengeong kucing.
 
 ---
